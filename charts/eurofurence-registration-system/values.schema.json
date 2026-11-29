@@ -39,6 +39,11 @@
           "description": "enable creating an ingress",
           "default": false
         },
+        "className": {
+          "type": "string",
+          "description": "ingress className, for example traefik or nginx",
+          "default": "nginx"
+        },
         "host": {
           "type": "string",
           "description": "hostname for the ingress (and possibly the certificate)"

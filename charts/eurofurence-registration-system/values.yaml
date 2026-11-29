@@ -7,6 +7,7 @@ global: {}
 
 ingress:
   enable: false
+  className: nginx
   tls:
     enable: false
 
